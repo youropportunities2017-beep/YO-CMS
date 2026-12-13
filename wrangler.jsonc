@@ -10,12 +10,7 @@
 			"database_name": "yo-cms",
 		},
 	],
-	"r2_buckets": [
-		{
-			"binding": "MEDIA",
-			"bucket_name": "yo-cms-media",
-		},
-	],
+	"kv_namespaces": [{ "binding": "YO_MEDIA" }],
 	// Co-editing rooms, one Durable Object per entry being edited
 	"durable_objects": {
 		"bindings": [{ "name": "EMDASH_ROOMS", "class_name": "EmDashRoom" }],
